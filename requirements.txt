@@ -1,0 +1,8 @@
+# 运行依赖（壁语 · 本地壁纸）
+PySide6-Essentials==6.12.0
+PySide6-Addons==6.12.0
+Pillow>=10.0
+
+# 仅开发时用于生成示例壁纸（tools/make_samples.py），正式运行不需要：
+# numpy
+# imageio-ffmpeg

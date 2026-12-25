@@ -1,0 +1,37 @@
+[
+  {
+    "file": "aurora_night.jpg",
+    "title": "极光夜空",
+    "category": "自然风景"
+  },
+  {
+    "file": "sunset_peaks.jpg",
+    "title": "暮色群山",
+    "category": "自然风景"
+  },
+  {
+    "file": "neon_tides.jpg",
+    "title": "霓虹流光",
+    "category": "抽象霓虹"
+  },
+  {
+    "file": "gif_flow.gif",
+    "title": "流光溢彩",
+    "category": "抽象霓虹"
+  },
+  {
+    "file": "gif_aura.gif",
+    "title": "呼吸光环",
+    "category": "抽象霓虹"
+  },
+  {
+    "file": "aurora_drift.mp4",
+    "title": "极光流动",
+    "category": "自然风景"
+  },
+  {
+    "file": "neon_waves.mp4",
+    "title": "彩色波浪",
+    "category": "抽象霓虹"
+  }
+]
